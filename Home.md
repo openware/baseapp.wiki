@@ -1,1 +1,1 @@
-Welcome to the baseapp wiki!
+* [Styling](https://github.com/openware/baseapp/wiki/BEM-styling-for-SCSS)
