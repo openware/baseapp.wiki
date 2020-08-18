@@ -1,0 +1,1 @@
+Use BEM for SCSS classes
